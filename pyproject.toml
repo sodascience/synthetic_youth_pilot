@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "asciibars>=0.0.3",
+    "ibridges>=2.2.0",
     "metasyn-disclosure>=0.2.0",
     "metasyn[extra]>=2.0.0",
     "polars>=1.27.1",
@@ -14,3 +15,6 @@ dependencies = [
 
 [tool.ruff]
 line-length = 100
+
+[tool.uv.sources]
+metasyn = { path = "../metasyn", editable = true }
